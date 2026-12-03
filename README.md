@@ -1,6 +1,6 @@
-# 873 Little Electronic Art Projects
+# 874 Little Electronic Art Projects
 
-> Latest addition :sparkles: [LM386 Oscillator](./Electronics101/LM386/Oscillator) - Letting the LM386 amplifier break free as the oscillator it always wanted to be.
+> Latest addition :sparkles: [220V DC Boost Converter Module 2](./Electronics101/Power/220vBoostConverterModule2) - Review another 12V DC to 220V AC/DC boost converter module. Test and reverse-engineer the circuit.
 
 LEAP is just my personal collection of electronics projects - usually involving an Arduino or other microprocessor in one way or another.
 Some are full-blown projects, while many are trivial breadboard experiments, intended to learn and explore something interesting.

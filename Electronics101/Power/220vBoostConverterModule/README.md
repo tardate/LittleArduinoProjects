@@ -16,6 +16,8 @@ This is a common 220V DC boost converter design, available from many sources. Th
 
 ![module-pcb](./assets/module-pcb.jpg)
 
+See also [LEAP#874 220V DC Boost Converter Module 2](../220vBoostConverterModule2/) where I cover another similar module.
+
 ### Module Specifications
 
 As provided by the seller:
@@ -68,7 +70,7 @@ Three connection points:
 
 ### Module Construction
 
-I've redrawn the module construction below. Some key points:
+I've redrawn the schematic in EasyEDA. I can't guarantee it's totally correct. Some key points:
 
 * I don't know the details of the step-up transformer
     * input side actually appears to be 2-tap bridged with a 3-tap to provide 4-tap input (not correctly drawn in the schematic)
@@ -172,6 +174,7 @@ The input voltage needs to be adjusted to ensure the required output is generate
 
 ## Credits and References
 
+* [LEAP#874 220V DC Boost Converter Module 2](../220vBoostConverterModule2/) - another similar module
 * ["DC 12-16.8V to 220V Boost Inverter Module High-Power 100W Boost Module Outdoor Universal Solar Panel Inverter DIY Electronic Kit" (aliexpress seller listing)](https://www.aliexpress.com/item/1005010587445476.html)
     * purchased for SG$3.80 (Jan-2026)
 * ["60pcs Neonlight Indicator Light Sign Lamp Assorted 4 * 10mm 5 * 12mm 6 * 16mm 20pcs each Red Vermelho Neon Light Lampada Bulb" (aliexpress seller listing)](https://www.aliexpress.com/item/32343993534.html)
