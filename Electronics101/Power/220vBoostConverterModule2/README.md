@@ -1,4 +1,4 @@
-# #xxx 220V DC Boost Converter Module 2
+# #874 220V DC Boost Converter Module 2
 
 Review another 12V DC to 220V AC/DC boost converter module. Test and reverse-engineer the circuit.
 
@@ -15,7 +15,7 @@ I've covered DC Boost Converter modules before - see [LEAP#828 220V DC Boost Con
 In these notes I'm taking a look at another common module: ["12V to 220V Step UP Power Module 35W DC-AC Boost Inverter Module Dual Channel Inverse Converter Booster Module Power Regulator" (aliexpress seller listing)](https://www.aliexpress.com/item/1005004323330760.html)
 purchased from A+A+A Store for S$1.58 (Nov-2026).
 
-The design follows a standard self-oscillating push-pull (Royer) converter topology.
+The design follows a standard self-oscillating push-pull ([Royer oscillator](https://en.wikipedia.org/wiki/Royer_oscillator)) converter topology.
 It is nominally designed to take 12V DC input, stepped up to ~220V AC or DC output,
 however the converter will work from as little as 2V DC in, and it is important to note that the output is completely unregulated - it will depend on the input voltage and load applied.
 
@@ -23,7 +23,7 @@ however the converter will work from as little as 2V DC in, and it is important 
 
 ![module](assets/module.jpg)
 
-I've redrawn the schematic in EasyEDA. Note that it is not guaranteed to be correct, and I do not know some component values.
+I've redrawn the schematic in EasyEDA. I can't guarantee it's totally correct, and I am missing some component values.
 
 ![module-schematic](assets/module-schematic.jpg)
 
@@ -70,6 +70,7 @@ Under test, working fine:
 ## Credits and References
 
 * [LEAP#828 220V DC Boost Converter Module](../220vBoostConverterModule/)
+* [Royer oscillator](https://en.wikipedia.org/wiki/Royer_oscillator)
 * ["12V to 220V Step UP Power Module 35W DC-AC Boost Inverter Module Dual Channel Inverse Converter Booster Module Power Regulator" (aliexpress seller listing)](https://www.aliexpress.com/item/1005004323330760.html)
     * Purchased from A+A+A Store for S$1.58 (Nov-2026)
 * ["New 1 Pc Flame/Candle Shapes E14 3W Fire LED Light Edison Bulb Lighting Vintage Flickering Effect Tungsten Novel Candle Tip Lamp" (aliexpress seller listing)](https://www.aliexpress.com/item/1005002870869026.html)

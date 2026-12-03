@@ -1,4 +1,14 @@
 {
+    "/electronics101/power/220vboostconvertermodule2/": {
+        "id": 874,
+        "title": "220V DC Boost Converter Module 2",
+        "summary": "Review another 12V DC to 220V AC/DC boost converter module. Test and reverse-engineer the circuit.",
+        "tags": [
+            "Power",
+            "Boost Converter",
+            "Step-up Converter"
+        ]
+    },
     "/electronics101/lm386/oscillator/": {
         "id": 873,
         "title": "LM386 Oscillator",

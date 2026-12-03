@@ -7,12 +7,24 @@
   <id>https://leap.tardate.com/</id>
   <icon>https://leap.tardate.com/catalog/assets/images/favicon-32x32.png</icon>
   <logo>https://leap.tardate.com/catalog/assets/images/favicon-32x32.png</logo>
-  <updated>2026-11-26T05:08:00Z</updated>
+  <updated>2026-12-03T14:25:00Z</updated>
   <author>
     <name>Paul Gallagher</name>
     <email>gallagher.paul@gmail.com</email>
     <uri>https://github.com/tardate</uri>
   </author>
+  <entry>
+    <id>https://leap.tardate.com/electronics101/power/220vboostconvertermodule2/</id>
+    <link href="https://leap.tardate.com/electronics101/power/220vboostconvertermodule2/"/>
+    <g:image_link>https://leap.tardate.com/electronics101/power/220vboostconvertermodule2/assets/220vboostconvertermodule2_build.jpg</g:image_link>
+    <updated>2026-12-03T14:25:00Z</updated>
+    <title>#874 220V DC Boost Converter Module 2</title>
+    <summary>Review another 12V DC to 220V AC/DC boost converter module. Test and reverse-engineer the circuit.</summary>
+    <content type="html">&lt;div&gt;&lt;p&gt;Review another 12V DC to 220V AC/DC boost converter module. Test and reverse-engineer the circuit.&lt;/p&gt;&lt;img src="https://leap.tardate.com/electronics101/power/220vboostconvertermodule2/assets/220vboostconvertermodule2_build.jpg" /&gt;&lt;/div&gt;</content>
+    <category term="Power"/>
+    <category term="Boost Converter"/>
+    <category term="Step-up Converter"/>
+  </entry>
   <entry>
     <id>https://leap.tardate.com/electronics101/lm386/oscillator/</id>
     <link href="https://leap.tardate.com/electronics101/lm386/oscillator/"/>
