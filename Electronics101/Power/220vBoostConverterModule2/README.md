@@ -67,6 +67,30 @@ Under test, working fine:
 
 ![test](assets/module-test.jpg)
 
+### Output Isolation
+
+The output is floating with respect to the input.
+A significant AC offset can be measured between LV input and HV output. With 9V DC in, measures ~210Vrms to both HV- and HV+ DC outputs
+
+I *gingerly* tested establishing a common LV and HV DC ground, and this does appear to work OK.
+I **cannot** guarantee this is safe or recommend this however, mainly because the HV output side is not completely galvanically isolated from the LV input side due to the out centre-tap being used to feedback to the input oscillator.
+
+Since the module does not have any smoothing capacitors on the DC output, I do see some significant HV AC ripple leaking through:
+
+| Input | LV-HV Ground | DC out | LV- to HV- (AC) | LV- to HV+ (AC) |
+|-------|--------------|--------|-----------------|-----------------|
+| 9V DC | isolated     | 143V   | 210Vrms         | 210Vrms         |
+| 9V DC | common       | 149V   | 0Vrms           | 505Vrms         |
+
+Adding a 47nF smoothing capacitor to the DC output seems to effectively eliminate the AC ripple with a common ground:
+
+| Input | LV-HV Ground | DC out | LV- to HV- (AC) | LV- to HV+ (AC) |
+|-------|--------------|--------|-----------------|-----------------|
+| 9V DC | isolated     | 203V   | 122Vrms         | 122Vrms         |
+| 9V DC | common       | 203V   | 0Vrms           | 0Vrms           |
+
+![test-isolation](./assets/test-isolation.jpg)
+
 ## Credits and References
 
 * [LEAP#828 220V DC Boost Converter Module](../220vBoostConverterModule/)
