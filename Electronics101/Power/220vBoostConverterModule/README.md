@@ -155,14 +155,17 @@ While the lamp doubled the load, it hasn't helped with regulation.
 ### Output Isolation
 
 The output is floating with respect to the input.
-i.e. if one attempts to measure LV ground to either HV- or HV+, the act of taking the measurement will un-float the respective output terminal and the reading will be ~0V.
+A significant AC offset can be measured between LV input and HV output. With 9V DC in, measures ~86Vrms to both HV- and HV+ DC outputs
 
-I *gingerly* tested connecting/shorting LV ground to HV ground:
+I *gingerly* tested establishing a common LV and HV DC ground:
 
-* This fixes the output relative to the input ground.
+* This fixes the DC output relative to the input ground.
 * It **appears** to work without any negative affects.
+    * With a 9V DC in, delivers 175V DC out in both cases
+    * No significant AC ripple on the DC output
     * I checked for any changes in voltage drops across diodes, but could not find any differences.
-    * I **cannot** guarantee this though.
+
+I **cannot** guarantee this is safe or recommend this however, mainly because the HV output side is not completely galvanically isolated from the LV input side due to the out centre-tap being used to feedback to the input oscillator.
 
 ![test-isolation](./assets/test-isolation.jpg)
 
