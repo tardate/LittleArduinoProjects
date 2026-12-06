@@ -1,4 +1,4 @@
-# #396 CapacitiveTouchOrgan
+# #396 Capacitive Touch Organ
 
 A simple chromatic scale organ, controlled with a Freescale/NXP MPR121 Proximity Capacitive Touch Sensor and an Arduino.
 
@@ -12,19 +12,20 @@ Here's a quick demo..
 
 The MPR121 is a capacitive touch sensor.
 Originally produced by Freescale (now NXP), the part is end-of-life but still widely available, especially
-on breakout boards
-[like this one](https://www.aliexpress.com/item/Free-shipping-MPR121-Breakout-v12-Proximity-Capacitive-Touch-Sensor-Controller-Keyboard-Development-Board/32236870852.html).
+on breakout boards.
+
+I purchased ["Free shipping MPR121 Breakout v12 Proximity Capacitive Touch Sensor Controller Keyboard Development Board" (aliexpress seller listing)](https://www.aliexpress.com/item/Free-shipping-MPR121-Breakout-v12-Proximity-Capacitive-Touch-Sensor-Controller-Keyboard-Development-Board/32236870852.html)
+from "Sincere Company Store" for US$1.70 (Jul-2016). Note: no longer available from this seller.
 
 ![MPR121_module](./assets/MPR121_module.jpg?raw=true)
 
 Both [Sparkfun](https://learn.sparkfun.com/tutorials/mpr121-hookup-guide) and
 [Adafruit](https://learn.adafruit.com/adafruit-mpr121-12-key-capacitive-touch-sensor-breakout-tutorial/overview)
-have procude boards and tutorials at one point.
+have produced boards and tutorials.
 
 I think I first picked up one of these modules after watching Julian Ilett's video:
 
 [![clip](https://img.youtube.com/vi/AhVizoU8CB4/0.jpg)](https://www.youtube.com/watch?v=AhVizoU8CB4)
-
 
 ## Voltage Matching
 
@@ -32,14 +33,13 @@ The MPR121 is a <3.6V device, but I'm testing it here with an Arduino Uno runnin
 The Uno conveniently provides 3.3V, which is fine to power the module,
 but that doesn't help the I²C bus and interrupt.
 
-Although I believe some have run the I²C at 5V without immediately destroying the module, I'm running the bus through a level shiter module.
+Although I believe some have run the I²C at 5V without immediately destroying the module, I'm running the bus through a level shifter module.
 
 Since the interrupt is output from the module (active low), it doesn't need level shifting.
 
-
 ## Code
 
-The [CapacitiveTouchOrgan](./CapacitiveTouchOrgan.ino) sketch implements a simple 12-tone (chromatic scale from C5/523.25Hz) organ:
+The [CapacitiveTouchOrgan.ino](./CapacitiveTouchOrgan.ino) sketch implements a simple 12-tone (chromatic scale from C5/523.25Hz) organ:
 
 * on interrupt from the MPR121..
 * uses the Adafruit_MPR121 library to get touch state via I²C/Wire
@@ -51,7 +51,19 @@ Uses:
 * Standard [tone function](https://www.arduino.cc/reference/en/language/functions/advanced-io/tone/)
 * [Adafruit_MPR121](https://github.com/adafruit/Adafruit_MPR121)
 
+<iframe src="https://vayce.app/embed/audio-note-frequency-converter/?note=0&oct=5" width="800" height="676"
+        style="width:100%;border:0" loading="lazy" allow="clipboard-write"
+        title="Note to Frequency Converter"></iframe>
+<script src="https://vayce.app/embed.js" async></script>
+<p class="vayce-embed-credit" style="margin:0.5rem 0 0;padding:0 0.5rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 1rem;font-family:inherit;font-size:1rem;line-height:1.5">
+  <span><a href="https://vayce.app/tools/audio-note-frequency-converter/?note=0&oct=5&ref=embed" target="_blank" rel="noopener" style="color:inherit;display:inline-flex;align-items:center;gap:0.25rem;opacity:.8;transition:opacity .15s">Note to Frequency Converter<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></span>
+  <span><span style="opacity:.55">from </span><a href="https://vayce.app/?ref=embed" target="_blank" rel="noopener" style="color:inherit;display:inline-flex;align-items:center;gap:0.25rem;opacity:.8;transition:opacity .15s">Vayce<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></span>
+</p>
+<style>.vayce-embed-credit a:hover{opacity:1!important}</style>
+
 ## Breadboard Construction
+
+Designed with Fritzing: see [CapacitiveTouchOrgan.fzz](./CapacitiveTouchOrgan.fzz).
 
 ![Breadboard](./assets/CapacitiveTouchOrgan_bb.jpg?raw=true)
 
@@ -88,6 +100,9 @@ All connections on the underside of the cardboard base:
 * [MPR121 Hookup Guide](https://learn.sparkfun.com/tutorials/mpr121-hookup-guide) - sparkfun
 * [1-Day Project: MPR121 Capacitive Touch Sensor Music Organ](https://www.youtube.com/watch?v=AhVizoU8CB4) - Julian Ilett
 * [Adafruit MPR121 12-Key Capacitive Touch Sensor Breakout Tutorial](https://learn.adafruit.com/adafruit-mpr121-12-key-capacitive-touch-sensor-breakout-tutorial/overview)
-* [MPR121 Breakout v12 Proximity Capacitive Touch Sensor Controller Keyboard Development Board](https://www.aliexpress.com/item/Free-shipping-MPR121-Breakout-v12-Proximity-Capacitive-Touch-Sensor-Controller-Keyboard-Development-Board/32236870852.html) - example from aliexpress seller
-* [Frequencies for equal-tempered scale, A4 = 440 Hz](https://pages.mtu.edu/~suits/notefreqs.html)
+* ["Free shipping MPR121 Breakout v12 Proximity Capacitive Touch Sensor Controller Keyboard Development Board" (aliexpress seller listing)](https://www.aliexpress.com/item/Free-shipping-MPR121-Breakout-v12-Proximity-Capacitive-Touch-Sensor-Controller-Keyboard-Development-Board/32236870852.html)
+    * Purchased from "Sincere Company Store" for US$1.70 (Jul-2016)
+    * No longer available from this seller
+* [Note to Frequency Converter](https://vayce.app/tools/audio-note-frequency-converter/)
+* [Frequencies for equal-tempered scale, A4 = 440 Hz](https://web.archive.org/web/20220322055217/https://pages.mtu.edu/~suits/notefreqs.html) now only at archive.org.
 * [..as mentioned on my blog](https://blog.tardate.com/2018/07/leap396-capacitive-touch-organ.html)

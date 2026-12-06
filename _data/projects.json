@@ -4591,12 +4591,13 @@
     },
     "/playground/capacitivetouchorgan/": {
         "id": 396,
-        "title": "CapacitiveTouchOrgan",
+        "title": "Capacitive Touch Organ",
         "summary": "a simple chromatic scale organ, controlled with a Freescale/NXP MPR121 Proximity Capacitive Touch Sensor and an Arduino",
         "tags": [
             "Audio",
             "Sensors",
-            "MPR121"
+            "MPR121",
+            "Arduino"
         ]
     },
     "/8051/at89c2051/blinky/": {
