@@ -12,14 +12,16 @@ Here's a quick demo..
 
 The MPR121 is a capacitive touch sensor.
 Originally produced by Freescale (now NXP), the part is end-of-life but still widely available, especially
-on breakout boards
-[like this one](https://www.aliexpress.com/item/Free-shipping-MPR121-Breakout-v12-Proximity-Capacitive-Touch-Sensor-Controller-Keyboard-Development-Board/32236870852.html).
+on breakout boards.
+
+I purchased ["Free shipping MPR121 Breakout v12 Proximity Capacitive Touch Sensor Controller Keyboard Development Board" (aliexpress seller listing)](https://www.aliexpress.com/item/Free-shipping-MPR121-Breakout-v12-Proximity-Capacitive-Touch-Sensor-Controller-Keyboard-Development-Board/32236870852.html)
+from "Sincere Company Store" for US$1.70 (Jul-2016). Note: no longer available from this seller.
 
 ![MPR121_module](./assets/MPR121_module.jpg?raw=true)
 
 Both [Sparkfun](https://learn.sparkfun.com/tutorials/mpr121-hookup-guide) and
 [Adafruit](https://learn.adafruit.com/adafruit-mpr121-12-key-capacitive-touch-sensor-breakout-tutorial/overview)
-have produced boards and tutorials at one point.
+have produced boards and tutorials.
 
 I think I first picked up one of these modules after watching Julian Ilett's video:
 
@@ -98,7 +100,9 @@ All connections on the underside of the cardboard base:
 * [MPR121 Hookup Guide](https://learn.sparkfun.com/tutorials/mpr121-hookup-guide) - sparkfun
 * [1-Day Project: MPR121 Capacitive Touch Sensor Music Organ](https://www.youtube.com/watch?v=AhVizoU8CB4) - Julian Ilett
 * [Adafruit MPR121 12-Key Capacitive Touch Sensor Breakout Tutorial](https://learn.adafruit.com/adafruit-mpr121-12-key-capacitive-touch-sensor-breakout-tutorial/overview)
-* [MPR121 Breakout v12 Proximity Capacitive Touch Sensor Controller Keyboard Development Board](https://www.aliexpress.com/item/Free-shipping-MPR121-Breakout-v12-Proximity-Capacitive-Touch-Sensor-Controller-Keyboard-Development-Board/32236870852.html) - example from aliexpress seller
+* ["Free shipping MPR121 Breakout v12 Proximity Capacitive Touch Sensor Controller Keyboard Development Board" (aliexpress seller listing)](https://www.aliexpress.com/item/Free-shipping-MPR121-Breakout-v12-Proximity-Capacitive-Touch-Sensor-Controller-Keyboard-Development-Board/32236870852.html)
+    * Purchased from "Sincere Company Store" for US$1.70 (Jul-2016)
+    * No longer available from this seller
 * [Note to Frequency Converter](https://vayce.app/tools/audio-note-frequency-converter/)
 * [Frequencies for equal-tempered scale, A4 = 440 Hz](https://web.archive.org/web/20220322055217/https://pages.mtu.edu/~suits/notefreqs.html) now only at archive.org.
 * [..as mentioned on my blog](https://blog.tardate.com/2018/07/leap396-capacitive-touch-organ.html)
