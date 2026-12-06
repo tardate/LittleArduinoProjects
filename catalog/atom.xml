@@ -5564,12 +5564,13 @@
     <link href="https://leap.tardate.com/playground/capacitivetouchorgan/"/>
     <g:image_link>https://leap.tardate.com/playground/capacitivetouchorgan/assets/capacitivetouchorgan_build.jpg</g:image_link>
     <updated>2018-06-09T15:33:51Z</updated>
-    <title>#396 CapacitiveTouchOrgan</title>
+    <title>#396 Capacitive Touch Organ</title>
     <summary>a simple chromatic scale organ, controlled with a Freescale/NXP MPR121 Proximity Capacitive Touch Sensor and an Arduino</summary>
     <content type="html">&lt;div&gt;&lt;p&gt;a simple chromatic scale organ, controlled with a Freescale/NXP MPR121 Proximity Capacitive Touch Sensor and an Arduino&lt;/p&gt;&lt;img src="https://leap.tardate.com/playground/capacitivetouchorgan/assets/capacitivetouchorgan_build.jpg" /&gt;&lt;/div&gt;</content>
     <category term="Audio"/>
     <category term="Sensors"/>
     <category term="MPR121"/>
+    <category term="Arduino"/>
   </entry>
   <entry>
     <id>https://leap.tardate.com/8051/at89c2051/blinky/</id>
