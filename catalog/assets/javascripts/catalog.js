@@ -55,13 +55,15 @@
         ],
         order: [[0, "desc"]],
         rowCallback: function(row, data, index) {
-          var base_name;
+          var base_name, base_name_lc;
           var cell, main_cell, description_cell;
           var project_rel_url, category_array, category_labels;
           var hero_image_rel_url, main_hero_frag, description_hero_frag;
 
-          base_name = data.relative_path.split('/').pop();
-          project_rel_url = data.relative_path + '/'
+          base_name = data.original_relative_path.split('/').pop();
+          base_name_lc = data.relative_path.split('/').pop();
+          project_rel_url = data.original_relative_path + '/'
+          project_rel_url_lc = data.relative_path + '/'
 
           if (instance.hero_images) {
             hero_image_rel_url = project_rel_url + 'assets/' + base_name + '_build.jpg';
