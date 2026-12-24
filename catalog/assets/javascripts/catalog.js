@@ -67,7 +67,7 @@
           project_rel_url = data.relative_path + '/'
 
           if (instance.hero_images) {
-            hero_image_rel_url = project_rel_url + 'assets/' + base_name + '_build.jpg';
+            hero_image_rel_url = project_rel_url + 'assets/' + base_name_original + '_build.jpg';
 
             main_hero_frag = '<img class="tardate-hero" src="' + hero_image_rel_url + '" alt="">';
             description_hero_frag = '<div class="media-right"> \
